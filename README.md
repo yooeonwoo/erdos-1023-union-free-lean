@@ -39,3 +39,7 @@ The complete local verification transcript is in [verification.txt](.lake/verifi
 - P. Erdős, *Some unsolved problems in graph theory and combinatorial analysis*, Combinatorial Mathematics and its Applications (Oxford, 1969), 1971, pp. 97–109, especially p. 105.
 - D. J. Kleitman, *Extremal properties of collections of subsets containing no two sets and their union*, J. Combin. Theory Ser. A **20** (1976), 390–392. [Publisher](https://doi.org/10.1016/0097-3165(76)90037-6)
 - The Formal Conjectures Authors, definitions and statements, Apache-2.0, revision `f606af160664c5a10952e9a957b100a1cd45bbeb`. [Problem statement](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/ErdosProblems/1023.lean)
+
+## Development & Verification
+- **Production:** Under human maintainer direction (`Eonwoo Yoo`), the AI coding agent (`Codex in Orca (gpt-6.2-astra)`) drafted the original Lean 4 proof modules and packaging from the cited mathematical sources and pinned upstream statements.
+- **Self-assessment:** The maintainer (`Eonwoo Yoo`) audited statement and definition fidelity, Mathlib-only source originality, `0 sorry` outside `Challenge.lean`, standard axioms (`propext`, `Classical.choice`, `Quot.sound`), and independent verification via `lake build`, `leanchecker`, and Palomar Comparator (Lean, NanoDa, and con-ron). No independent human domain-expert mathematical referee has reviewed the proof.
