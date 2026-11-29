@@ -1,0 +1,43 @@
+version: "v0.4"
+project:
+  name: "Erdős Problem 1023 on union-free set families"
+  description: >-
+    Proves that the maximum size of a subfamily-union-free family on n points
+    is asymptotic to the middle binomial coefficient. An explicit finite upper
+    bound and Wallis's product give the asymptotic constant and the order estimate.
+  authors: ["Eonwoo Yoo (yooeonwoo)"]
+  responsible_maintainers: ["Eonwoo Yoo (yooeonwoo)"]
+  license: "Apache-2.0"
+classification:
+  arxiv: ["math.CO"]
+  msc2020: ["05D05"]
+sources:
+  - title: "Some unsolved problems in graph theory and combinatorial analysis"
+    authors: ["Paul Erdős"]
+    id: "Combinatorial Mathematics and its Applications (Oxford, 1969), 1971, pp. 97–109"
+    location: "p. 105"
+    type: "conference proceedings"
+    relationship: "independently-proves"
+  - title: "Extremal properties of collections of subsets containing no two sets and their union"
+    authors: ["Daniel J. Kleitman"]
+    id: "https://doi.org/10.1016/0097-3165(76)90037-6"
+    location: "Journal of Combinatorial Theory, Series A 20 (1976), 390–392"
+    type: "article"
+    relationship: "background"
+    note: "Addresses the two-member union restriction. The proof here uses the arbitrary-subfamily condition."
+  - title: "Formal Conjectures, Erdős Problem 1023 and SubfamilyUnionFree"
+    authors: ["The Formal Conjectures Authors"]
+    id: "https://github.com/google-deepmind/formal-conjectures/tree/f606af160664c5a10952e9a957b100a1cd45bbeb"
+    location: "FormalConjectures/ErdosProblems/1023.lean and FormalConjecturesForMathlib/Combinatorics/SetFamily/UnionFree.lean"
+    type: "theorem statements"
+    relationship: "formalizes"
+    license: "Apache-2.0"
+    note: "The two definitions and three theorem headers are reproduced verbatim."
+automation:
+  methods:
+    - method: "agent"
+      models: ["gpt-6.2-astra"]
+      framework: "Codex in Orca"
+review:
+  status: "self-assessed"
+  notes: "Mechanical verification commands and their output are recorded in .lake/verification.txt."

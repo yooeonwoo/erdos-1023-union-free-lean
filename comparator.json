@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "definition_names": [],
+  "theorem_names": [
+    "Erdos1023.erdos_1023",
+    "Erdos1023.erdos_1023.variants.erdos_kleitman",
+    "Erdos1023.erdos_1023.variants.hunter"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
